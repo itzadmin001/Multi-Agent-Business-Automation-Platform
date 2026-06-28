@@ -143,7 +143,7 @@ def human_approval(state):
     decision = input("Approve? (y/n): ").lower().strip()
 
    
-    if decision in ["y",  "yes"]:
+    if decision in ["y", "yes"]:
 
         return {
 
