@@ -40,7 +40,7 @@ Rules
 2. Never answer from memory.
 3. Summarize findings.
 4. Mention important facts.
-5. Return clean research notes."""
+5. Return clean research notes. """
     return tavily_client.search(query=query)
 
 def Article_writer(state: State):
