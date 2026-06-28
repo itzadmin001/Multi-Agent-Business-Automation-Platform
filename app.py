@@ -115,7 +115,7 @@ def Report_Agent(state: State):
 
 
 def research_info(state:State):
-    """ research information using Tavily Search.You MUST always use the search tool before answering. """
+    """ research information using Tavily Search.You MUST always use the  search tool before answering. """
    
     result = agent.invoke({
         "messages":[
